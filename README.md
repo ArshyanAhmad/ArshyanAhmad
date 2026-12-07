@@ -51,7 +51,6 @@
 | [Agentic CLI](https://github.com/ArshyanAhmad/agentic-cli) | AI-powered developer CLI designed to bring AI capabilities into terminal-based workflows. | Node.js, JavaScript, Google AI SDK, Commander, Prisma |
 | [Achilis](https://github.com/ArshyanAhmad/achilis) | AI-powered development workspace featuring an integrated code editor and agent-oriented backend architecture. | React, Vite, Redux Toolkit, Firebase, Monaco Editor, Redis |
 | [Rail-Sanket](https://github.com/ArshyanAhmad/rail-sanket) | Railway block-planning and optimization prototype developed for Smart India Hackathon 2026. | Next.js, React, TypeScript, Tailwind CSS |
-| [F1 Drive](YOUR-F1-DRIVE-REPOSITORY-LINK) | AI-powered tool to search Formula 1 footage and find key moments like overtakes, battles, and crashes. | YOUR-TECH-STACK |
 
 ---
 
@@ -67,7 +66,7 @@
 </p>
 
 <p>
-  <img src="https://ghchart.rshah.org/58a6ff/ArshyanAhmad" alt="Contribution graph" />
+  <img src="https://raw.githubusercontent.com/ArshyanAhmad/ArshyanAhmad/output/github-snake-dark.svg" alt="Contribution snake" />
 </p>
 
 ---
