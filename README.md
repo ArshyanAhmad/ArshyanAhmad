@@ -65,9 +65,6 @@
   <img src="https://streak-stats.demolab.com/?user=ArshyanAhmad&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
 
-<p>
-  <img src="https://raw.githubusercontent.com/ArshyanAhmad/ArshyanAhmad/output/github-snake-dark.svg" alt="Contribution snake" />
-</p>
 
 ---
 
