@@ -56,13 +56,13 @@
 
 ## 📊 GitHub Stats
 
-<p>
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ArshyanAhmad&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ArshyanAhmad&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ArshyanAhmad&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ArshyanAhmad&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
-<p>
-  <img src="https://streak-stats.demolab.com/?user=ArshyanAhmad&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=ArshyanAhmad&theme=tokyonight&hide_border=true" />
 </p>
 
 
